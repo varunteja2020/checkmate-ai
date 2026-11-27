@@ -1,0 +1,12 @@
+{
+  "lane_id": "LANE 4",
+  "basket_id": "TXN-1001",
+  "items": [
+    {
+      "sku": "PLU-4128",
+      "name": "Apple",
+      "qty": 1,
+      "unit_price": 1.25
+    }
+  ]
+}

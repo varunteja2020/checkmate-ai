@@ -1,0 +1,12 @@
+{
+  "lane_id": "LANE 4",
+  "basket_id": "TXN-1003",
+  "items": [
+    {
+      "sku": "PLU-4011",
+      "name": "Bananas",
+      "qty": 1,
+      "unit_price": 0.59
+    }
+  ]
+}
